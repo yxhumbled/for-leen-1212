@@ -10,9 +10,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Gaegu:wght@400;700&display=swap">
-  <link rel="stylesheet" href="styles.css">
-  <script src="copy.js" defer></script>
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script src="copy.js?v=2" defer></script>
+  <script src="script.js?v=2" defer></script>
 </head>
 <body>
   <svg class="doodle-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
@@ -95,7 +95,7 @@
           <div class="envelope">
             <div class="envelope-back"></div>
             <button class="envelope-button" type="button" aria-controls="envelope-card" aria-expanded="false" data-label="envelopeOpen"></button>
-            <div class="envelope-card paper" id="envelope-card" aria-hidden="true" data-letter="13"></div>
+            <div class="envelope-card paper" id="envelope-card" aria-hidden="true" data-copy="envelopeCard"></div>
             <svg class="envelope-front" viewBox="0 0 400 250" preserveAspectRatio="none" aria-hidden="true">
               <path class="fold-left" d="M2 7 218 153 398 7v236l-6 5H8l-6-6Z"/>
               <path class="fold-pocket" d="M3 242 193 100q9-6 17 0l187 141-5 7H8Z"/>
@@ -109,10 +109,16 @@
           </div>
         </div>
         <p class="envelope-hint" aria-hidden="true" data-copy="envelopeOpen"></p>
+        <a class="envelope-next" href="#play" hidden>
+          <span data-copy="envelopeNext"></span>
+          <svg class="ink" viewBox="0 0 64 62" aria-hidden="true">
+            <path d="M23 3c21 9 27 28 11 48m-7-15 5 17 16-5"/>
+          </svg>
+        </a>
       </div>
     </section>
 
-    <section class="play-chapter chapter" aria-labelledby="play-heading">
+    <section class="play-chapter chapter" id="play" aria-labelledby="play-heading">
       <div class="play-field paper" data-draw>
         <svg class="ink play-orbit" viewBox="0 0 560 390" preserveAspectRatio="none" aria-hidden="true">
           <path class="trace" pathLength="1" d="M44 244c-57-69 63-160 216-186 179-31 276 27 260 121-13 80-193 151-341 139-91-8-160-48-142-102"/>
@@ -143,7 +149,7 @@
       <div class="closing-note paper" data-draw>
         <span class="tape closing-tape" aria-hidden="true"></span>
         <svg class="ink closing-heart" viewBox="0 0 64 64" aria-hidden="true"><use class="trace" href="#heart"/></svg>
-        <h2 id="closing-heading" data-letter="12"></h2>
+        <h2 id="closing-heading" data-copy="closing"></h2>
         <svg class="ink closing-underline" viewBox="0 0 340 50" preserveAspectRatio="none" aria-hidden="true">
           <path class="trace" pathLength="1" d="M6 30C79 26 176 13 333 13m-247 29c78-11 139-16 204-11"/>
         </svg>

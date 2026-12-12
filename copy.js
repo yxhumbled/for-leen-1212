@@ -20,11 +20,18 @@ const copy = {
     "but the prettiest thing about you is how kind you are",
     "i am really lucky i know you",
     "thank you for being you",
+    "every moment with you has meant so much to me",
+    "even the little ones that probably seemed like nothing",
+    "especially when i get to hear you laugh",
+    "i think that's what i mean when i say you make a normal day feel softer",
+    "i hope this makes you smile a little too",
     "amer"
   ],
   "envelopeHeading": "one little thing",
   "envelopeOpen": "open the envelope",
   "envelopeClose": "close the envelope",
+  "envelopeCard": "youre so cutee",
+  "envelopeNext": "keep scrolling we're not done yet",
   "playHeading": "tap anywhere here",
   "wallHeading": "little things about you",
   "wallHint": "move the stickers around",
@@ -41,5 +48,6 @@ const copy = {
     "i am really lucky i know you",
     "i mean it"
   ],
-  "footer": "made by amer for leen 12/12"
+  "closing": "thank u for being the best part of my life leenoo",
+  "footer": "made by amer and by heart"
 };

@@ -323,11 +323,13 @@ button:focus-visible, a:focus-visible {
   position: absolute;
   z-index: 1;
   inset: 17% 12% 9%;
-  padding-bottom: 13%;
+  padding: 0 .55rem 13%;
   border: 1px solid var(--faint-ink);
   background-color: var(--cream);
   box-shadow: .18rem .25rem 0 var(--shadow);
-  font-size: clamp(2.5rem, 8vw, 5.1rem);
+  font-size: clamp(1.8rem, 6vw, 3.4rem);
+  line-height: .95;
+  text-align: center;
   opacity: 0;
   transform: translateY(5%);
   transition: transform .52s ease-in .12s, opacity .12s linear .5s;
@@ -356,6 +358,21 @@ button:focus-visible, a:focus-visible {
 .seal .ink { width: 57%; }
 .envelope-button { z-index: 4; background: transparent; border: 0; }
 .envelope-hint { margin-top: 1.2rem; font-size: clamp(1.25rem, 3vw, 1.85rem); }
+.envelope-next {
+  display: flex;
+  align-items: center;
+  gap: .26rem;
+  margin-top: .9rem;
+  padding: .3rem .55rem;
+  border-bottom: 1px dashed currentColor;
+  font-size: clamp(1rem, 3vw, 1.45rem);
+  line-height: 1;
+  text-decoration: none;
+  transform: rotate(-2deg);
+}
+.envelope-next[hidden] { display: none; }
+.envelope-next:hover span { text-decoration: underline; text-underline-offset: .16em; }
+.envelope-next svg { width: 1.2rem; flex: none; }
 
 /* A button as big as the dotted sheet */
 .play-chapter { justify-items: center; padding: 2.8rem 1rem; background: var(--grain), var(--pink); }
@@ -470,7 +487,7 @@ button:focus-visible, a:focus-visible {
   box-shadow: .5rem .65rem 0 var(--shadow);
 }
 .closing-tape { top: -.85rem; right: 16%; transform: rotate(13deg); }
-.closing h2 { max-width: 10ch; text-align: center; font: 400 clamp(2.6rem, 10vw, 7.5rem)/.98 var(--display); letter-spacing: -.055em; }
+.closing h2 { max-width: 17ch; text-align: center; font: 400 clamp(2.05rem, 7.7vw, 5.3rem)/1.03 var(--display); letter-spacing: -.055em; }
 .closing-heart { width: clamp(2rem, 6vw, 4rem); margin-bottom: .6rem; transform: rotate(-13deg); }
 .closing-underline { width: min(70%, 19rem); height: 2.2rem; margin-top: .2rem; transform: rotate(2deg); }
 .closing footer { margin-top: 2rem; text-align: center; font-size: clamp(1.12rem, 3vw, 1.5rem); }

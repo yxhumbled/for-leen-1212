@@ -5,9 +5,6 @@ document.querySelector("[data-meta]").content = copy.description;
 document.querySelectorAll("[data-copy]").forEach(element => {
   element.textContent = copy[element.dataset.copy];
 });
-document.querySelectorAll("[data-letter]").forEach(element => {
-  element.textContent = copy.letter[Number(element.dataset.letter)];
-});
 document.querySelectorAll("[data-label]").forEach(element => {
   element.setAttribute("aria-label", copy[element.dataset.label]);
 });
@@ -20,13 +17,15 @@ const letterStyles = {
   7: "compact",
   9: "compact",
   12: "compact",
-  13: "signature",
+  14: "compact",
+  15: "compact",
 };
 const letterLines = copy.letter.map((text, index) => {
   const line = document.createElement(index === 0 ? "h2" : "p");
   line.className = "letter-line";
   if (index === 0) line.id = "letter-heading";
   if (letterStyles[index]) line.classList.add(letterStyles[index]);
+  if (index === copy.letter.length - 1) line.classList.add("signature");
   line.textContent = text;
   return line;
 });
@@ -66,6 +65,7 @@ const envelope = document.querySelector(".envelope");
 const envelopeButton = document.querySelector(".envelope-button");
 const envelopeCard = document.querySelector("#envelope-card");
 const envelopeHint = document.querySelector(".envelope-hint");
+const envelopeNext = document.querySelector(".envelope-next");
 envelopeButton.addEventListener("click", () => {
   const open = envelope.classList.toggle("is-open");
   const action = open ? copy.envelopeClose : copy.envelopeOpen;
@@ -73,6 +73,7 @@ envelopeButton.addEventListener("click", () => {
   envelopeButton.setAttribute("aria-label", action);
   envelopeCard.setAttribute("aria-hidden", String(!open));
   envelopeHint.textContent = action;
+  if (open) envelopeNext.hidden = false;
 });
 
 const playField = document.querySelector(".play-field");
