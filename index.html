@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="" data-meta="description">
+  <title></title>
+  <link rel="icon" href="assets/heart.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Gaegu:wght@400;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="copy.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg class="doodle-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="heart" viewBox="0 0 64 64">
+      <path pathLength="1" d="M30 53C23 47 4 34 6 20 8 8 23 6 31 19 39 6 55 8 58 19 62 32 44 47 30 53Z"/>
+    </symbol>
+    <symbol id="star" viewBox="0 0 64 64">
+      <path pathLength="1" d="m33 5 7 18 19 1-15 13 5 20-18-11-17 10 5-19L5 24l19-1Z"/>
+    </symbol>
+    <symbol id="spark" viewBox="0 0 64 64">
+      <path pathLength="1" d="M32 4c1 19 8 26 27 28-17 1-25 8-27 27-2-17-9-25-27-28C23 30 30 21 32 4Z"/>
+    </symbol>
+    <symbol id="rays" viewBox="0 0 64 64">
+      <path pathLength="1" d="m24 39-13-8m25-4-6-17m17 16 4-13"/>
+    </symbol>
+  </svg>
+
+  <main>
+    <section class="cover chapter" aria-labelledby="name">
+      <header class="cover-masthead wrap">
+        <svg class="ink" viewBox="0 0 64 64" aria-hidden="true"><use href="#heart"/></svg>
+        <span data-copy="coverLabel"></span>
+      </header>
+      <div class="cover-spread wrap" data-draw>
+        <div class="cover-note paper">
+          <span class="tape cover-tape" aria-hidden="true"></span>
+          <p class="cover-lead" data-copy="coverLead"></p>
+          <div class="name-wrap">
+            <h1 id="name" data-copy="name"></h1>
+            <svg class="ink name-underline" viewBox="0 0 430 55" preserveAspectRatio="none" aria-hidden="true">
+              <path class="trace" pathLength="1" d="M6 36C125 10 277 7 423 18M83 47C206 29 287 28 365 36"/>
+            </svg>
+          </div>
+          <svg class="ink note-heart" viewBox="0 0 64 64" aria-hidden="true"><use class="trace" href="#heart"/></svg>
+        </div>
+        <figure class="cover-print paper" aria-hidden="true">
+          <div class="print-art">
+            <svg class="print-drawing ink" viewBox="0 0 420 380">
+              <path class="print-orbit trace" pathLength="1" d="M49 257c-62-52 68-169 190-199 148-37 178 24 113 113-55 76-208 143-289 110-31-13-49-28-44-47"/>
+              <path class="print-orbit trace" pathLength="1" d="M363 80c54 53-36 155-174 202-87 30-151 19-170-15"/>
+              <path class="print-heart-shadow" d="M210 282C180 255 76 196 81 132c4-54 72-69 117-12 39-57 110-61 132-14 30 64-84 152-120 176Z"/>
+              <path class="print-heart" d="M204 272C174 245 70 186 75 122c4-54 72-69 117-12 39-57 110-61 132-14 30 64-84 152-120 176Z"/>
+              <path class="print-stitch" d="M204 253c-41-30-120-84-117-129 3-42 57-55 96-6l10 12 9-13c34-49 94-57 112-17 24 52-72 130-110 153Z"/>
+              <path class="print-glint trace" pathLength="1" d="M104 129c-1-16 7-27 19-31m11-4 7-1m109 113c15-13 28-25 39-40"/>
+              <use class="trace print-star" href="#spark" x="21" y="51" width="36" height="36"/>
+              <use class="trace print-star" href="#star" x="334" y="19" width="49" height="49"/>
+              <use class="trace print-star" href="#spark" x="326" y="245" width="42" height="42"/>
+              <use class="trace print-star" href="#spark" x="97" y="303" width="25" height="25"/>
+              <path class="trace" pathLength="1" d="m69 52-8-9M360 224l15-9m-2 22 13-1M155 301l4 13m8-17 9 10"/>
+            </svg>
+          </div>
+          <span class="print-corner" aria-hidden="true"></span>
+        </figure>
+        <span class="date-stamp paper" data-copy="date"></span>
+        <svg class="ink cover-spark" viewBox="0 0 64 64" aria-hidden="true"><use class="trace" href="#spark"/></svg>
+      </div>
+      <a class="scroll-note" href="#letter">
+        <span data-copy="scroll"></span>
+        <svg class="ink" viewBox="0 0 64 62" aria-hidden="true">
+          <path d="M23 3c21 9 27 28 11 48m-7-15 5 17 16-5"/>
+        </svg>
+      </a>
+    </section>
+
+    <section class="letter chapter" id="letter" aria-labelledby="letter-heading">
+      <article class="letter-sheet paper" data-draw>
+        <span class="tape letter-tape" aria-hidden="true"></span>
+        <svg class="ink letter-spark" viewBox="0 0 64 64" aria-hidden="true"><use class="trace" href="#spark"/></svg>
+        <svg class="ink letter-heart" viewBox="0 0 64 64" aria-hidden="true"><use class="trace" href="#heart"/></svg>
+        <div class="letter-lines" id="letter-lines"></div>
+      </article>
+    </section>
+
+    <section class="envelope-chapter chapter" aria-labelledby="envelope-heading">
+      <div class="envelope-paper paper" data-draw>
+        <h2 id="envelope-heading" data-copy="envelopeHeading"></h2>
+        <div class="envelope-scene">
+          <svg class="ink mail-spark" viewBox="0 0 64 64" aria-hidden="true"><use class="trace" href="#spark"/></svg>
+          <svg class="ink mail-rays" viewBox="0 0 64 64" aria-hidden="true"><use class="trace" href="#rays"/></svg>
+          <div class="envelope">
+            <div class="envelope-back"></div>
+            <button class="envelope-button" type="button" aria-controls="envelope-card" aria-expanded="false" data-label="envelopeOpen"></button>
+            <div class="envelope-card paper" id="envelope-card" aria-hidden="true" data-letter="13"></div>
+            <svg class="envelope-front" viewBox="0 0 400 250" preserveAspectRatio="none" aria-hidden="true">
+              <path class="fold-left" d="M2 7 218 153 398 7v236l-6 5H8l-6-6Z"/>
+              <path class="fold-pocket" d="M3 242 193 100q9-6 17 0l187 141-5 7H8Z"/>
+            </svg>
+            <div class="envelope-flap" aria-hidden="true">
+              <svg viewBox="0 0 400 145" preserveAspectRatio="none">
+                <path d="M2 2H398L211 136q-12 10-23 0Z"/>
+              </svg>
+              <span class="seal"><svg class="ink" viewBox="0 0 64 64"><use href="#heart"/></svg></span>
+            </div>
+          </div>
+        </div>
+        <p class="envelope-hint" aria-hidden="true" data-copy="envelopeOpen"></p>
+      </div>
+    </section>
+
+    <section class="play-chapter chapter" aria-labelledby="play-heading">
+      <div class="play-field paper" data-draw>
+        <svg class="ink play-orbit" viewBox="0 0 560 390" preserveAspectRatio="none" aria-hidden="true">
+          <path class="trace" pathLength="1" d="M44 244c-57-69 63-160 216-186 179-31 276 27 260 121-13 80-193 151-341 139-91-8-160-48-142-102"/>
+          <path class="trace" pathLength="1" d="M375 57c132 8 189 64 140 136-52 77-229 138-352 121"/>
+        </svg>
+        <svg class="ink play-heart" viewBox="0 0 64 64" aria-hidden="true"><use class="trace" href="#heart"/></svg>
+        <svg class="ink play-star" viewBox="0 0 64 64" aria-hidden="true"><use class="trace" href="#star"/></svg>
+        <svg class="ink play-spark" viewBox="0 0 64 64" aria-hidden="true"><use class="trace" href="#spark"/></svg>
+        <svg class="ink play-rays" viewBox="0 0 64 64" aria-hidden="true"><use class="trace" href="#rays"/></svg>
+        <h2><button id="play-heading" class="play-button" type="button" data-copy="playHeading"></button></h2>
+        <div class="particles" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="wall-chapter chapter" aria-labelledby="wall-heading">
+      <div class="wall-paper paper" data-draw>
+        <header class="wall-heading">
+          <h2 id="wall-heading" data-copy="wallHeading"></h2>
+          <p class="wall-hint" data-copy="wallHint"></p>
+        </header>
+        <p class="visually-hidden" id="keyboard-hint" data-copy="keyboardHint"></p>
+        <div class="sticker-board" id="sticker-board"></div>
+        <button class="wall-reset" type="button" data-copy="reset"></button>
+      </div>
+    </section>
+
+    <section class="closing chapter" aria-labelledby="closing-heading">
+      <div class="closing-note paper" data-draw>
+        <span class="tape closing-tape" aria-hidden="true"></span>
+        <svg class="ink closing-heart" viewBox="0 0 64 64" aria-hidden="true"><use class="trace" href="#heart"/></svg>
+        <h2 id="closing-heading" data-letter="12"></h2>
+        <svg class="ink closing-underline" viewBox="0 0 340 50" preserveAspectRatio="none" aria-hidden="true">
+          <path class="trace" pathLength="1" d="M6 30C79 26 176 13 333 13m-247 29c78-11 139-16 204-11"/>
+        </svg>
+      </div>
+      <footer data-copy="footer"></footer>
+    </section>
+  </main>
+</body>
+</html>
