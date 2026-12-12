@@ -3,7 +3,7 @@
   --pink: #f5cdd3;
   --yellow: #f6df98;
   --berry: #7b233c;
-  --rose: #dc929f;
+  --rose: #e6a7b2;
   --hand: "Gaegu", "Segoe Print", "Comic Sans MS", cursive;
   --display: "Caprasimo", Georgia, serif;
   --grain: url("assets/grain.svg");
@@ -346,12 +346,13 @@ button:focus-visible, a:focus-visible {
   left: 50%;
   translate: -50% 0;
   rotate: -10deg;
-  backface-visibility: hidden;
   border-radius: 51% 46% 53% 48%;
   background: var(--grain), var(--berry);
   color: var(--cream);
   box-shadow: 0 .12rem 0 var(--shadow);
+  transition: opacity .12s ease .53s;
 }
+.is-open .seal { opacity: 0; transition-delay: 0s; }
 .seal .ink { width: 57%; }
 .envelope-button { z-index: 4; background: transparent; border: 0; }
 .envelope-hint { margin-top: 1.2rem; font-size: clamp(1.25rem, 3vw, 1.85rem); }
@@ -501,7 +502,8 @@ button:focus-visible, a:focus-visible {
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .drawing .trace, .letter-line, .envelope-card, .envelope-flap, .is-open .envelope-card, .is-open .envelope-flap { transition: none; }
+  .drawing .trace, .letter-line, .envelope-card, .envelope-flap, .seal,
+  .is-open .envelope-card, .is-open .envelope-flap, .is-open .seal { transition: none; }
   .particle { animation: appear .5s ease-out both; will-change: opacity; transform: translate(-50%, -50%); }
   @keyframes appear { from { opacity: 1; } to { opacity: 0; } }
 }
